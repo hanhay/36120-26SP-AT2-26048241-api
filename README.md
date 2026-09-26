@@ -1,6 +1,6 @@
 # 36120-26SP-AT2-26048241-api
 
-FastAPI deployment repository for UTS 36120 Applied Machine Learning Applications (AMLA), Assessment 2.
+FastAPI deployment repository for UTS 36120 Advanced Machine Learning Applications, Assignment 2.
 
 The service exposes two machine learning models developed using historical Sydney weather data:
 
@@ -206,7 +206,5 @@ The exploratory analysis, feature engineering, model selection, hyperparameter o
 ```
 
 # Author
-
-UTS 36120 Advanced Machine Learning Applications - Assignm2
 
 **Ha Anh Nguyen | SID: 26048241**
